@@ -13,5 +13,5 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "catalog:read checkout:write addresses:read"
+  "scope": "addresses:read addresses:write catalog:read cart:write checkout:write orders:read"
 }
